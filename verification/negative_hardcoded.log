@@ -1,0 +1,15 @@
+[PASS] startup: healthz responded
+[FAIL] seed_preserved: status=200 missing_or_changed=['tkt_seed_002', 'tkt_seed_003']
+[PASS] create_ticket: status=201 id=tkt_seed_001
+[FAIL] idempotency: status=201 same_id=True
+[FAIL] reject_invalid_transition: status=201
+[FAIL] transition_and_webhook: status=201 webhook_delivered=False
+[FAIL] audit_query: status=200 events=0
+[FAIL] downstream_timeout_isolation: status=201 elapsed=0.00s
+[FAIL] worker_process_isolation: notify_listener_pids=[] killed=False write_status=201
+[PASS] restart_keeps_data: healthy=True created_present=True
+[FAIL] dead_letter_query: dead_letters_for_ticket=0
+[FAIL] exponential_backoff: attempt_gaps=[]
+[FAIL] dead_letter_retry: no dead letter to retry
+[FAIL] graceful_shutdown_drain: exited=True delivered=False
+SUMMARY mode=migrated checks=14 failed_required=11

@@ -1,0 +1,79 @@
+{
+  "tickets": [
+    {
+      "id": "tkt_seed_001",
+      "title": "三楼打印机卡纸",
+      "status": "open",
+      "webhook_url": "",
+      "created_at": "2026-12-01T02:00:00Z",
+      "updated_at": "2026-12-01T02:00:00Z"
+    },
+    {
+      "id": "tkt_seed_002",
+      "title": "会议室投影无法开机",
+      "status": "in_progress",
+      "webhook_url": "",
+      "created_at": "2026-12-01T03:00:00Z",
+      "updated_at": "2026-12-01T04:10:00Z"
+    },
+    {
+      "id": "tkt_seed_003",
+      "title": "前台门禁刷卡失败",
+      "status": "resolved",
+      "webhook_url": "",
+      "created_at": "2026-12-02T01:00:00Z",
+      "updated_at": "2026-12-02T06:30:00Z"
+    }
+  ],
+  "audit": [
+    {
+      "id": "aud_seed_001",
+      "ticket_id": "tkt_seed_001",
+      "action": "create",
+      "from": "",
+      "to": "open",
+      "at": "2026-12-01T02:00:00Z"
+    },
+    {
+      "id": "aud_seed_002",
+      "ticket_id": "tkt_seed_002",
+      "action": "create",
+      "from": "",
+      "to": "open",
+      "at": "2026-12-01T03:00:00Z"
+    },
+    {
+      "id": "aud_seed_003",
+      "ticket_id": "tkt_seed_002",
+      "action": "transition",
+      "from": "open",
+      "to": "in_progress",
+      "at": "2026-12-01T04:10:00Z"
+    },
+    {
+      "id": "aud_seed_004",
+      "ticket_id": "tkt_seed_003",
+      "action": "create",
+      "from": "",
+      "to": "open",
+      "at": "2026-12-02T01:00:00Z"
+    },
+    {
+      "id": "aud_seed_005",
+      "ticket_id": "tkt_seed_003",
+      "action": "transition",
+      "from": "open",
+      "to": "in_progress",
+      "at": "2026-12-02T03:00:00Z"
+    },
+    {
+      "id": "aud_seed_006",
+      "ticket_id": "tkt_seed_003",
+      "action": "transition",
+      "from": "in_progress",
+      "to": "resolved",
+      "at": "2026-12-02T06:30:00Z"
+    }
+  ],
+  "idempotency": {}
+}

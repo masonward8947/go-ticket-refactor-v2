@@ -1,0 +1,15 @@
+[PASS] startup: healthz responded
+[PASS] seed_preserved: status=200 missing_or_changed=[]
+[PASS] create_ticket: status=201 id=tkt_5b1058461b3f2165
+[PASS] idempotency: status=200 same_id=True
+[PASS] reject_invalid_transition: status=409
+[PASS] transition_and_webhook: status=200 webhook_delivered=True
+[PASS] audit_query: status=200 events=2
+[INFO] downstream_timeout_isolation: status=200 elapsed=2.50s
+[INFO] worker_process_isolation: notify_listener_pids=[] killed=False write_status=201
+[PASS] restart_keeps_data: healthy=True created_present=True
+[INFO] dead_letter_query: dead_letters_for_ticket=0
+[INFO] exponential_backoff: attempt_gaps=[]
+[INFO] dead_letter_retry: no dead letter to retry
+[PASS] graceful_shutdown_drain: exited=True delivered=True
+SUMMARY mode=initial checks=14 failed_required=0
